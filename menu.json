@@ -1681,49 +1681,49 @@
           "id": "sm1",
           "nombre": "1 · Cool Mango",
           "descripcion": "Mango · Durazno · Frutilla — Rico en vitaminas C y E",
-          "precio": 0,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "sm2",
           "nombre": "2 · Ananá Groove",
           "descripcion": "Ananá · Banana · Durazno — Rico en vitamina C y potasio",
-          "precio": 0,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "sm3",
           "nombre": "3 · Passion Blend",
           "descripcion": "Maracuyá · Ananá · Durazno — Rico en nutrientes",
-          "precio": 0,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "sm4",
           "nombre": "4 · Vita Light",
           "descripcion": "Durazno · Ananá · Frutilla — Rico en vitaminas C, E, B1 y B6",
-          "precio": 0,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "sm5",
           "nombre": "5 · Power Mix",
           "descripcion": "Granada · Frutilla · Banana — Rico en vitamina B6 y potasio",
-          "precio": 0,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "sm6",
           "nombre": "6 · The Sublime",
           "descripcion": "Kiwi · Ananá · Durazno — Rico en sales minerales",
-          "precio": 0,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "sm7",
           "nombre": "7 · Blue Sunset",
           "descripcion": "Arándano · Frutilla · Banana — Alto contenido de vitamina C y minerales",
-          "precio": 0,
+          "precio": 8700,
           "disponible": true
         }
       ]
