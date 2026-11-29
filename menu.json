@@ -985,13 +985,6 @@
           "disponible": true
         },
         {
-          "id": "tra5",
-          "nombre": "Jarra Spritz",
-          "descripcion": "Aperol, jugo de Naranja y rodaja de Naranjas frescas",
-          "precio": 23000,
-          "disponible": true
-        },
-        {
           "id": "tra6",
           "nombre": "Carpano Originale",
           "descripcion": "Vermut Carpano Rosso, Soda y Aceituna",
@@ -1031,13 +1024,6 @@
           "nombre": "Cynar Pomelo",
           "descripcion": "Cynar 70, gaseosa de Pomelo y Rodaja Pomelo fresco",
           "precio": 9200,
-          "disponible": true
-        },
-        {
-          "id": "tra12",
-          "nombre": "Jarra Americano",
-          "descripcion": "Americano Gancia, gaseosa Pomelo, Rodajas de Pomelo rosado fresco y Menta",
-          "precio": 19000,
           "disponible": true
         }
       ]
