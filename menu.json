@@ -1413,14 +1413,14 @@
         },
         {
           "id": "caf8",
-          "nombre": "Cappuccino Jarro",
+          "nombre": "Capuccino Jarro",
           "descripcion": "Café, crema de leche batida, canela y chocolate rallado ",
           "precio": 4900,
           "disponible": true
         },
         {
           "id": "caf9",
-          "nombre": "Cappuccino Doble",
+          "nombre": "Capuccino Doble",
           "descripcion": "Café, crema de leche batida, canela y chocolate rallado",
           "precio": 8100,
           "disponible": true
