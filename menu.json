@@ -1618,28 +1618,28 @@
           "id": "sal5",
           "nombre": "Licuados",
           "descripcion": "",
-          "precio": 6700,
+          "precio": 7000,
           "disponible": true
         },
         {
           "id": "sal6",
           "nombre": "Smoothies",
           "descripcion": "",
-          "precio": 8700,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "sal7",
           "nombre": "Milkshake",
           "descripcion": "",
-          "precio": 8700,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "sal8",
           "nombre": "Exprimido de Naranja",
           "descripcion": "",
-          "precio": 6700,
+          "precio": 7000,
           "disponible": true
         },
         {
