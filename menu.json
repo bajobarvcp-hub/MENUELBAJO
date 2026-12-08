@@ -86,14 +86,14 @@
           "nombre": "Jamón y Queso",
           "descripcion": "",
           "precio": 4500,
-          "disponible": true
+          "disponible": false
         },
         {
           "id": "emp2",
           "nombre": "Bondiola de cerdo braseada",
           "descripcion": "",
           "precio": 5400,
-          "disponible": true
+          "disponible": false
         },
         {
           "id": "emp3",
