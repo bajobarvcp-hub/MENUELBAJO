@@ -93,14 +93,14 @@
           "nombre": "Bondiola de cerdo braseada",
           "descripcion": "",
           "precio": 5400,
-          "disponible": false
+          "disponible": true
         },
         {
           "id": "emp3",
           "nombre": "Ojo de bife al Malbec",
           "descripcion": "",
           "precio": 5600,
-          "disponible": false
+          "disponible": true
         },
         {
           "id": "new_1782402138488_1",
