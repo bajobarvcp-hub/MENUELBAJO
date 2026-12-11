@@ -869,14 +869,14 @@
           "id": "cho3",
           "nombre": "Warsteiner 250cc",
           "descripcion": "",
-          "precio": 7000,
+          "precio": 5200,
           "disponible": true
         },
         {
           "id": "cho4",
           "nombre": "Warsteiner 500cc",
           "descripcion": "",
-          "precio": 12000,
+          "precio": 9000,
           "disponible": true
         },
         {
