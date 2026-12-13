@@ -576,7 +576,7 @@
           "nombre": "Finca Magnolia Negra Reserva 3/4",
           "descripcion": "Cabernet Sauvignon",
           "precio": 20000,
-          "disponible": true
+          "disponible": false
         },
         {
           "id": "new_1790173446668_3",
