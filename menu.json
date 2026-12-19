@@ -870,28 +870,28 @@
           "nombre": "Warsteiner 250cc",
           "descripcion": "",
           "precio": 5200,
-          "disponible": true
+          "disponible": false
         },
         {
           "id": "cho4",
           "nombre": "Warsteiner 500cc",
           "descripcion": "",
           "precio": 9000,
-          "disponible": true
+          "disponible": false
         },
         {
           "id": "cho1",
           "nombre": "Imperial Lager 250cc",
           "descripcion": "",
           "precio": 5100,
-          "disponible": true
+          "disponible": false
         },
         {
           "id": "cho2",
           "nombre": "Imperial Lager 500cc",
           "descripcion": "",
           "precio": 8900,
-          "disponible": true
+          "disponible": false
         }
       ]
     },
