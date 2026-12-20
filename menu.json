@@ -884,14 +884,14 @@
           "nombre": "Imperial Lager 250cc",
           "descripcion": "",
           "precio": 5100,
-          "disponible": false
+          "disponible": true
         },
         {
           "id": "cho2",
           "nombre": "Imperial Lager 500cc",
           "descripcion": "",
           "precio": 8900,
-          "disponible": false
+          "disponible": true
         }
       ]
     },
