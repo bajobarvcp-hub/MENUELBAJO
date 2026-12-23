@@ -904,15 +904,15 @@
           "id": "new_1798036376908_1",
           "nombre": "Grant´s Triple Wood",
           "descripcion": "",
-          "precio": 0,
-          "disponible": false
+          "precio": 7000,
+          "disponible": true
         },
         {
           "id": "whi2",
           "nombre": "The Famouse Grouse",
           "descripcion": "",
-          "precio": 0,
-          "disponible": false
+          "precio": 9000,
+          "disponible": true
         },
         {
           "id": "whi3",
