@@ -14,7 +14,7 @@
         {
           "id": "ent1",
           "nombre": "Porción de Rabas a la Romana   ",
-          "descripcion": "Acompañada de salsa tártara.",
+          "descripcion": "Porción de 350grs, acompañada de salsa tártara.",
           "precio": 28500,
           "disponible": true
         },
@@ -35,14 +35,14 @@
         {
           "id": "new_1783952270477_1",
           "nombre": "Gambas al Ajillo",
-          "descripcion": "Acompañado de pan de pizza.",
+          "descripcion": "Porción de 200grs, acompañado de pan de pizza.",
           "precio": 25000,
           "disponible": true
         },
         {
           "id": "ent3",
           "nombre": "Tiras de Calamar",
-          "descripcion": "Acompañada de salsa tártara.",
+          "descripcion": "Porcón de 300grs, acompañada de salsa tártara.",
           "precio": 22000,
           "disponible": true
         },
