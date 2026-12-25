@@ -15,14 +15,14 @@
           "id": "ent1",
           "nombre": "Porción de Rabas a la Romana   ",
           "descripcion": "Porción de 350grs, acompañada de salsa tártara.",
-          "precio": 28500,
+          "precio": 31000,
           "disponible": true
         },
         {
           "id": "new_1788210517312_1",
           "nombre": "Provoleta",
           "descripcion": "250 grs de provoleta con rúcula, jamón crudo y mermelada de tomate.",
-          "precio": 22000,
+          "precio": 24000,
           "disponible": true
         },
         {
@@ -36,21 +36,21 @@
           "id": "new_1783952270477_1",
           "nombre": "Gambas al Ajillo",
           "descripcion": "Porción de 200grs, acompañado de pan de pizza.",
-          "precio": 25000,
+          "precio": 27000,
           "disponible": true
         },
         {
           "id": "ent3",
           "nombre": "Tiras de Calamar",
           "descripcion": "Porcón de 300grs, acompañada de salsa tártara.",
-          "precio": 22000,
+          "precio": 24000,
           "disponible": true
         },
         {
           "id": "new_1787407996689_1",
           "nombre": "Fish & Chips",
           "descripcion": "Bastones de lenguado rebozado, acompañado de batatas fritas y cazuela de mayonesa de verdeo.",
-          "precio": 20000,
+          "precio": 22000,
           "disponible": true
         },
         {
@@ -64,14 +64,14 @@
           "id": "ent5",
           "nombre": "Papas Fritas Gratinadas",
           "descripcion": "Con muzzarella y panceta ahumada.",
-          "precio": 13500,
+          "precio": 14000,
           "disponible": true
         },
         {
           "id": "ent6",
           "nombre": "Papas Fritas con Cheddar",
           "descripcion": "",
-          "precio": 13500,
+          "precio": 14000,
           "disponible": true
         }
       ]
@@ -85,42 +85,42 @@
           "id": "emp1",
           "nombre": "Jamón y Queso",
           "descripcion": "",
-          "precio": 4500,
+          "precio": 4900,
           "disponible": true
         },
         {
           "id": "emp2",
           "nombre": "Bondiola de cerdo braseada",
           "descripcion": "",
-          "precio": 5400,
+          "precio": 5900,
           "disponible": true
         },
         {
           "id": "emp3",
           "nombre": "Ojo de bife al Malbec",
           "descripcion": "",
-          "precio": 5600,
+          "precio": 5900,
           "disponible": true
         },
         {
           "id": "new_1782402138488_1",
           "nombre": "Pollo Salada",
           "descripcion": "",
-          "precio": 4500,
+          "precio": 4900,
           "disponible": true
         },
         {
           "id": "emp6",
           "nombre": "Tucumana",
           "descripcion": "",
-          "precio": 5400,
+          "precio": 5900,
           "disponible": true
         },
         {
           "id": "emp5",
           "nombre": "Vegetariana",
           "descripcion": "",
-          "precio": 5400,
+          "precio": 5900,
           "disponible": true
         }
       ]
@@ -134,21 +134,21 @@
           "id": "pic1",
           "nombre": "Picada Clásica",
           "descripcion": "Salame, jamón cocido, jamón crudo, bondiola, queso reggianito, queso azul, queso pategras, queso tybo, pickles, aceitunas y papas fritas",
-          "precio": 50000,
+          "precio": 55000,
           "disponible": true
         },
         {
           "id": "pic2",
           "nombre": "Picada Playera",
           "descripcion": "Rabas a la romana, bastones de salmón, langostinos y lenguado rebozados, cazuela de salsa tártara y papas fritas",
-          "precio": 60000,
+          "precio": 65000,
           "disponible": true
         },
         {
           "id": "pic3",
           "nombre": "Picada Campestre",
           "descripcion": "Milanesas y supremas cortadas en tiras, bastones de muzzarella, aros de cebolla y papas fritas con cheddar",
-          "precio": 50000,
+          "precio": 55000,
           "disponible": true
         }
       ]
@@ -162,14 +162,14 @@
           "id": "che1",
           "nombre": "Salmón al Roquefort",
           "descripcion": "Salmón al grill con crema roquefort sobre vegetales grillados",
-          "precio": 40000,
+          "precio": 42000,
           "disponible": true
         },
         {
           "id": "che2",
           "nombre": "Entraña a la Pimienta",
           "descripcion": "Entraña con crema de pimienta negra, acompañada de ensalada de rúcula y parmesano",
-          "precio": 37000,
+          "precio": 38000,
           "disponible": true
         },
         {
@@ -183,28 +183,28 @@
           "id": "che4",
           "nombre": "Merluza a los 4 Quesos",
           "descripcion": "Merluza a los 4 quesos, acompañada de batata frita",
-          "precio": 24000,
+          "precio": 28000,
           "disponible": true
         },
         {
           "id": "che5",
           "nombre": "Bondiola de Cerdo a la Cerveza",
           "descripcion": "Bondiola de cerdo braseada a la cerveza, acompañada de papas españolas",
-          "precio": 30000,
+          "precio": 33000,
           "disponible": true
         },
         {
           "id": "new_1778365034324_1",
           "nombre": "Lenguado Rebozado",
           "descripcion": "Lenguado rebozado, acompañado de papas cuña y salsa brava.",
-          "precio": 30000,
+          "precio": 33000,
           "disponible": true
         },
         {
           "id": "che7",
           "nombre": "Guiso de Lenteja",
           "descripcion": "Chorizo colorado, chorizo de cerdo, carne vacuna, panceta ahumada, lentejas cocidas en salsa",
-          "precio": 26000,
+          "precio": 28000,
           "disponible": true
         }
       ]
@@ -218,42 +218,42 @@
           "id": "pas2",
           "nombre": "Sorrentinos de Jamón y Queso",
           "descripcion": "",
-          "precio": 0,
+          "precio": 28000,
           "disponible": true
         },
         {
           "id": "pas3",
           "nombre": "Panzottis de Calabaza y Mozzarella",
           "descripcion": "",
-          "precio": 28000,
+          "precio": 29000,
           "disponible": true
         },
         {
           "id": "pas4",
           "nombre": "Lasagna",
           "descripcion": "Jamón, queso, bolognesa, acelga y salsa fileto",
-          "precio": 30000,
+          "precio": 32000,
           "disponible": true
         },
         {
           "id": "new_1788212307976_3",
           "nombre": "Raviolon de Salmón",
           "descripcion": "Salmón y puerro, con crema de hierbas",
-          "precio": 31000,
+          "precio": 32000,
           "disponible": true
         },
         {
           "id": "pas5",
           "nombre": "Sorrentino Ojo de Bife al Horno",
           "descripcion": "Ojo de bife braseado en vegetales, caldo y vino blanco, al horno con crema de roquefort",
-          "precio": 31000,
+          "precio": 32000,
           "disponible": true
         },
         {
           "id": "new_1780938252093_1",
           "nombre": "Ñoquis con Ragú de lomo",
           "descripcion": "",
-          "precio": 28000,
+          "precio": 30000,
           "disponible": true
         },
         {
@@ -274,28 +274,28 @@
           "id": "ens1",
           "nombre": "Ensalada de Campo",
           "descripcion": "Colchón de lechuga y rúcula, bondiola de cerdo braseada, tomate, queso parmesano c/ aderezo de mostaza, miel y salsa de soja",
-          "precio": 24000,
+          "precio": 26000,
           "disponible": true
         },
         {
           "id": "ens2",
           "nombre": "Ensalada de Mar",
           "descripcion": "Colchón de rúcula y lechuga, langostinos rebozados, tomate y panceta ahumada",
-          "precio": 28000,
+          "precio": 30000,
           "disponible": true
         },
         {
           "id": "ens3",
           "nombre": "Ensalada Gourmet",
           "descripcion": "Colchón de lechuga y rúcula, tomate, pollo, queso, croutons y aderezo de mostaza antigua",
-          "precio": 22000,
+          "precio": 26000,
           "disponible": true
         },
         {
           "id": "ens4",
           "nombre": "Ensalada de Salmón Ahumado",
           "descripcion": "Colchón de lechuga y rúcula, salmón ahumado, tomate, cebolla salteada, aceitunas negras y aderezo de roquefort",
-          "precio": 29000,
+          "precio": 31000,
           "disponible": true
         },
         {
@@ -316,28 +316,28 @@
           "id": "min1",
           "nombre": "Milanesa de Ternera ",
           "descripcion": "",
-          "precio": 23000,
+          "precio": 24000,
           "disponible": true
         },
         {
           "id": "new_1786982291072_2",
           "nombre": "Suprema de Pollo",
           "descripcion": "",
-          "precio": 23000,
+          "precio": 24000,
           "disponible": true
         },
         {
           "id": "min2",
           "nombre": "Milanesa de Ternera a la Napolitana",
           "descripcion": "Milanesa de Ternera con salsa de tomate, jamón, muzzarella y orégano",
-          "precio": 29000,
+          "precio": 30000,
           "disponible": true
         },
         {
           "id": "new_1786981747203_1",
           "nombre": "Suprema de  Pollo a la Napolitana ",
           "descripcion": "Suprema de Pollo con salsa de tomate, jamón, muzzarella y orégano",
-          "precio": 29000,
+          "precio": 30000,
           "disponible": true
         },
         {
@@ -358,91 +358,91 @@
           "id": "san1",
           "nombre": "Tostado",
           "descripcion": "Pan de miga, jamón cocido, queso tybo y mayonesa",
-          "precio": 16000,
+          "precio": 18000,
           "disponible": true
         },
         {
           "id": "san2",
           "nombre": "Tostado de Baguetín",
           "descripcion": "Jamón cocido y queso tybo",
-          "precio": 16000,
+          "precio": 18000,
           "disponible": true
         },
         {
           "id": "san3",
           "nombre": "Tostado El Bajo",
           "descripcion": "Pan de campo, jamón, queso y mayonesa",
-          "precio": 19000,
+          "precio": 27000,
           "disponible": true
         },
         {
           "id": "san4",
           "nombre": "Crudo y Queso",
           "descripcion": "Pan de baguetín, jamón crudo, rúcula y queso parmesano",
-          "precio": 19000,
+          "precio": 20000,
           "disponible": true
         },
         {
           "id": "san5",
           "nombre": "Hamburguesa",
           "descripcion": "Medallón de carne, queso cheddar, lechuga y tomate",
-          "precio": 20000,
+          "precio": 21000,
           "disponible": true
         },
         {
           "id": "san6",
           "nombre": "Hamburguesa El Bajo",
           "descripcion": "Medallón de carne, doble cheddar y panceta",
-          "precio": 22000,
+          "precio": 23000,
           "disponible": true
         },
         {
           "id": "san7",
           "nombre": "Burger de Lomo",
           "descripcion": "Medallón de lomo 200g, cebolla caramelizada, cheddar, panceta y mayonesa casera",
-          "precio": 24000,
+          "precio": 25000,
           "disponible": true
         },
         {
           "id": "san8",
           "nombre": "Lomo Completo",
           "descripcion": "Bife de lomo, lechuga, tomate, jamón, queso, huevo y mayonesa casera",
-          "precio": 24000,
+          "precio": 25000,
           "disponible": true
         },
         {
           "id": "san9",
           "nombre": "Lomo El Bajo",
           "descripcion": "Bife de lomo, jamón, queso, huevo, panceta ahumada, pimientos asados y mayonesa casera",
-          "precio": 26000,
+          "precio": 27000,
           "disponible": true
         },
         {
           "id": "san10",
           "nombre": "Salmón Ahumado",
           "descripcion": "Pan de salvado, salmón ahumado, tomates deshidratados, rúcula y queso crema",
-          "precio": 28000,
+          "precio": 29000,
           "disponible": true
         },
         {
           "id": "san11",
           "nombre": "Bondiola Braseada",
           "descripcion": "Bondiola braseada, cebollas caramelizadas, pimientos asados, panceta ahumada y huevo frito",
-          "precio": 24000,
+          "precio": 26000,
           "disponible": true
         },
         {
           "id": "san12",
           "nombre": "Vegetariano",
           "descripcion": "Pan árabe, vegetales grillados y gratinado con queso provolone (pimientos, cebolla, zanahorias, zapallito, berenjena) y rúcula",
-          "precio": 23000,
+          "precio": 25000,
           "disponible": true
         },
         {
           "id": "san13",
           "nombre": "Sándwich de Mila/Suprema",
           "descripcion": "Milanesa de ternera o suprema de pollo, lechuga, tomate, jamón, queso, huevo y mayonesa casera",
-          "precio": 23000,
+          "precio": 25000,
           "disponible": true
         }
       ]
@@ -456,105 +456,105 @@
           "id": "piz1",
           "nombre": "El Bajo",
           "descripcion": "Tomate, muzzarella, queso azul, panceta ahumada, morrones y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz2",
           "nombre": "Pollo BBQ",
           "descripcion": "Tomate, muzzarella, dados de pollo salteados en salsa BBQ, morrones y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz3",
           "nombre": "Mediterránea",
           "descripcion": "Tomate, muzzarella, salteado de champiñones con panceta ahumada y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz4",
           "nombre": "4 Quesos",
           "descripcion": "Tomate, muzzarella, provolone, reggianito, queso azul y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz5",
           "nombre": "Siciliana",
           "descripcion": "Tomate, muzzarella, tomate, anchoas, champiñones y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz6",
           "nombre": "Hawaiana",
           "descripcion": "Tomate, muzzarella, jamón cocido, ananá, azúcar negra y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz7",
           "nombre": "Vegetariana",
           "descripcion": "Tomate, muzzarella, vegetales grillados y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz8",
           "nombre": "Palmitos",
           "descripcion": "Tomate, muzzarella, palmitos, salsa golf y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz9",
           "nombre": "Rúcula",
           "descripcion": "Tomate, muzzarella, rúcula, jamón crudo, queso parmesano y aceitunas",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         },
         {
           "id": "piz11",
           "nombre": "Muzzarella",
           "descripcion": "Tomate, muzzarella y aceitunas",
-          "precio": 29000,
+          "precio": 30000,
           "disponible": true
         },
         {
           "id": "piz12",
           "nombre": "Especial",
           "descripcion": "Tomate, muzzarella, jamón cocido, morrones y aceitunas",
-          "precio": 33000,
+          "precio": 35000,
           "disponible": true
         },
         {
           "id": "piz13",
           "nombre": "Napolitana",
           "descripcion": "Tomate, muzzarella, tomate fresco, provenzal y aceitunas",
-          "precio": 33000,
+          "precio": 35000,
           "disponible": true
         },
         {
           "id": "piz14",
           "nombre": "Provolone",
           "descripcion": "Tomate, muzzarella, queso provolone gratinado y aceitunas",
-          "precio": 33000,
+          "precio": 35000,
           "disponible": true
         },
         {
           "id": "piz15",
           "nombre": "Fugazzetta",
           "descripcion": "Tomate, muzzarella, cebolla salteada y aceitunas",
-          "precio": 33000,
+          "precio": 35000,
           "disponible": true
         },
         {
           "id": "piz10",
           "nombre": "Pizza Combinada",
           "descripcion": "Dos variedades de pizza a elección",
-          "precio": 35000,
+          "precio": 37000,
           "disponible": true
         }
       ]
@@ -576,7 +576,7 @@
           "nombre": "Finca Magnolia Negra Reserva 3/4",
           "descripcion": "Cabernet Sauvignon",
           "precio": 20000,
-          "disponible": false
+          "disponible": true
         },
         {
           "id": "new_1790173446668_3",
@@ -651,7 +651,7 @@
         {
           "id": "vin8",
           "nombre": "Fabre Montmayou Terruño 3/4",
-          "descripcion": "Malbec · Cabernet Franc",
+          "descripcion": "Malbec ",
           "precio": 30000,
           "disponible": true
         }
@@ -750,112 +750,112 @@
           "id": "cer1",
           "nombre": "Imperial Lager 473cc",
           "descripcion": "",
-          "precio": 7100,
+          "precio": 7500,
           "disponible": true
         },
         {
           "id": "cer2",
           "nombre": "Imperial Lager 1 Lt",
           "descripcion": "",
-          "precio": 12000,
+          "precio": 12500,
           "disponible": true
         },
         {
           "id": "new_1787328046225_2",
           "nombre": "Amstel 473cc",
           "descripcion": "",
-          "precio": 7100,
+          "precio": 7500,
           "disponible": true
         },
         {
           "id": "new_1787328141841_3",
           "nombre": "Amstel 1 Lt",
           "descripcion": "",
-          "precio": 12000,
+          "precio": 12500,
           "disponible": true
         },
         {
           "id": "cer4",
           "nombre": "Imperial Stout 473cc",
           "descripcion": "",
-          "precio": 8000,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "cer3",
           "nombre": "Imperial Stout 1 Lt",
           "descripcion": "",
-          "precio": 13600,
+          "precio": 14700,
           "disponible": true
         },
         {
           "id": "cer5",
           "nombre": "Imperial Roja 473cc",
           "descripcion": "",
-          "precio": 8000,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "cer6",
           "nombre": "Imperial IPA / APA 473cc",
           "descripcion": "",
-          "precio": 8000,
+          "precio": 8700,
           "disponible": true
         },
         {
           "id": "cer7",
           "nombre": "Imperial IPA / APA 1 Lt",
           "descripcion": "",
-          "precio": 13600,
+          "precio": 14700,
           "disponible": true
         },
         {
           "id": "cer8",
           "nombre": "Blue Moon 473cc",
           "descripcion": "",
-          "precio": 10500,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "new_1787327961106_1",
           "nombre": "Heineken 473cc",
           "descripcion": "",
-          "precio": 10500,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "cer10",
           "nombre": "Heineken S/alcohol 473cc",
           "descripcion": "",
-          "precio": 10500,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "cer9",
           "nombre": "Heineken 1 Lt",
           "descripcion": "",
-          "precio": 18000,
+          "precio": 18500,
           "disponible": true
         },
         {
           "id": "cer11",
           "nombre": "Miller 330cc",
           "descripcion": "",
-          "precio": 9000,
+          "precio": 9700,
           "disponible": true
         },
         {
           "id": "new_1787245883081_1",
           "nombre": "Miller 473cc",
           "descripcion": "",
-          "precio": 10500,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "cer12",
           "nombre": "Miller 1 Lt",
           "descripcion": "",
-          "precio": 14100,
+          "precio": 15000,
           "disponible": true
         }
       ]
@@ -883,14 +883,14 @@
           "id": "cho1",
           "nombre": "Imperial Lager 250cc",
           "descripcion": "",
-          "precio": 5100,
+          "precio": 5300,
           "disponible": true
         },
         {
           "id": "cho2",
           "nombre": "Imperial Lager 500cc",
           "descripcion": "",
-          "precio": 8900,
+          "precio": 9300,
           "disponible": true
         }
       ]
@@ -960,35 +960,35 @@
           "id": "tra1",
           "nombre": "Fernet Branca & Cola",
           "descripcion": "",
-          "precio": 9100,
+          "precio": 9900,
           "disponible": true
         },
         {
           "id": "tra2",
           "nombre": "Fernet Branca XL",
           "descripcion": "",
-          "precio": 15000,
+          "precio": 16000,
           "disponible": true
         },
         {
           "id": "tra3",
           "nombre": "Cuba Libre",
           "descripcion": "Havana Añejo Especial, Cola y rodajas de Limón",
-          "precio": 9100,
+          "precio": 9900,
           "disponible": true
         },
         {
           "id": "new_1788534925129_1",
           "nombre": "Gancia",
           "descripcion": "Americano Gancia, soda o gaseosa Lima Limón con rodaja de limón",
-          "precio": 8500,
+          "precio": 9100,
           "disponible": true
         },
         {
           "id": "tra4",
           "nombre": "Aperol Spritz",
           "descripcion": "Aperol, Espumante, dash de soda y rodaja de naranja",
-          "precio": 10900,
+          "precio": 12000,
           "disponible": true
         },
         {
@@ -1002,21 +1002,21 @@
           "id": "tra7",
           "nombre": "Copa Vermouth Carpano ",
           "descripcion": "Vermut Carpano Rosso, Soda y Rodaja de Naranja",
-          "precio": 10100,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "tra8",
           "nombre": "Carpano Cup",
           "descripcion": "Vermut Carpano Rosso, Gin Blu, Gaseosa Lima Limón y Twist de Pepino",
-          "precio": 10500,
+          "precio": 11000,
           "disponible": true
         },
         {
           "id": "tra9",
           "nombre": "Blu Negroni",
           "descripcion": "Vermut Carpano Rosso, Spirito Gin Blu y Bitter",
-          "precio": 10500,
+          "precio": 11000,
           "disponible": true
         },
         {
@@ -1030,7 +1030,7 @@
           "id": "tra11",
           "nombre": "Cynar Pomelo",
           "descripcion": "Cynar 70, gaseosa de Pomelo y Rodaja Pomelo fresco",
-          "precio": 9200,
+          "precio": 9500,
           "disponible": true
         }
       ]
@@ -1044,84 +1044,84 @@
           "id": "tb1",
           "nombre": "Caipiroska",
           "descripcion": "Vodka Sernova, Lima y Azúcar",
-          "precio": 10200,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "tb2",
           "nombre": "Wild Caipi",
           "descripcion": "Sernova Wild Berries, Lima y Azúcar",
-          "precio": 10200,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "tb3",
           "nombre": "Caipirinha",
           "descripcion": "Cachaça, Lima y Azúcar",
-          "precio": 10900,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "tb4",
           "nombre": "Caipirinha Maracuyá",
           "descripcion": "Cachaça, Lima, Azúcar y Maracuyá",
-          "precio": 11600,
+          "precio": 12500,
           "disponible": true
         },
         {
           "id": "tb5",
           "nombre": "Mojito Clásico",
           "descripcion": "Havana 3 años, Menta y Lima",
-          "precio": 10900,
+          "precio": 11500,
           "disponible": true
         },
         {
           "id": "tb6",
           "nombre": "Mojito Malibú",
           "descripcion": "Havana 3 años, Malibu, Menta y Lima",
-          "precio": 11600,
+          "precio": 12500,
           "disponible": true
         },
         {
           "id": "tb7",
           "nombre": "Mojito Maracuyá",
           "descripcion": "Havana 3 años, Maracuyá, Menta y Lima",
-          "precio": 11600,
+          "precio": 12500,
           "disponible": true
         },
         {
           "id": "tb8",
           "nombre": "Gancia Batido",
           "descripcion": "Gancia, Azúcar y Limón",
-          "precio": 8500,
+          "precio": 9100,
           "disponible": true
         },
         {
           "id": "tb9",
           "nombre": "Brancamenta Julep",
           "descripcion": "Brancamenta Ricetta Italiana, Almíbar, Jugo de Limón",
-          "precio": 10100,
+          "precio": 10500,
           "disponible": true
         },
         {
           "id": "tb10",
           "nombre": "Punt e Mes Julep",
           "descripcion": "Punt e Mes, Pomelo Rosado, Azúcar, Menta y Limón",
-          "precio": 10100,
+          "precio": 10500,
           "disponible": true
         },
         {
           "id": "tb11",
           "nombre": "Cynar Julep",
           "descripcion": "Cynar 70, menta, azúcar negra, Limón, gaseosa de Pomelo y ramita de menta",
-          "precio": 10300,
+          "precio": 11000,
           "disponible": true
         },
         {
           "id": "tb12",
           "nombre": "Jagermeister Julep",
           "descripcion": "Jagermeister, Menta, Azúcar Negra, Pomelo rosado y ramita de menta",
-          "precio": 13000,
+          "precio": 15000,
           "disponible": true
         }
       ]
@@ -1135,63 +1135,63 @@
           "id": "tt1",
           "nombre": "Beefeater Tonic",
           "descripcion": "Gin Beefeater, Tónica y Limón",
-          "precio": 12600,
+          "precio": 13500,
           "disponible": true
         },
         {
           "id": "tt2",
           "nombre": "Tanqueray Tonic",
           "descripcion": "Gin Tanqueray, Tónica y Limón",
-          "precio": 13000,
+          "precio": 14000,
           "disponible": true
         },
         {
           "id": "tt3",
           "nombre": "Bulldog Gin Tonic",
           "descripcion": "Gin Bulldog, Tónica y Limón",
-          "precio": 15000,
+          "precio": 16000,
           "disponible": true
         },
         {
           "id": "tt4",
           "nombre": "Blu Gin Tonic",
           "descripcion": "Spirito Blu Gin, Tónica y Limón",
-          "precio": 11600,
+          "precio": 12500,
           "disponible": true
         },
         {
           "id": "tt5",
           "nombre": "Brighton Tonic",
           "descripcion": "Gin Brighton, Tónica y Limón",
-          "precio": 10000,
+          "precio": 11000,
           "disponible": true
         },
         {
           "id": "tt7",
           "nombre": "Campari Tonic",
           "descripcion": "Campari, Agua Tónica y Rodaja de Limón",
-          "precio": 9800,
+          "precio": 11000,
           "disponible": true
         },
         {
           "id": "tt8",
           "nombre": "Bianco Tonic",
           "descripcion": "Vermut Carpano Bianco, Tónica y Rodaja de Limón",
-          "precio": 9200,
+          "precio": 9900,
           "disponible": true
         },
         {
           "id": "tt9",
           "nombre": "PEM Tonic",
           "descripcion": "Punt e Mes, Tónica",
-          "precio": 9200,
+          "precio": 9900,
           "disponible": true
         },
         {
           "id": "tt10",
           "nombre": "Mint Tonic",
           "descripcion": "Brancamenta Ricetta Italiana, Tónica",
-          "precio": 9200,
+          "precio": 9900,
           "disponible": true
         }
       ]
@@ -1205,42 +1205,42 @@
           "id": "tf1",
           "nombre": "Borghetti Frozen",
           "descripcion": "Licor de Café Borghetti, Helado Americana y Chocolate Águila",
-          "precio": 11600,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "tf2",
           "nombre": "Baileys Black",
           "descripcion": "Baileys, Havana 3 años, Helado Americana y Chocolate Águila",
-          "precio": 11600,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "tf3",
           "nombre": "Excelente",
           "descripcion": "Baileys, licor de Menta, Helado Americana y Chocolate Águila",
-          "precio": 11600,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "tf4",
           "nombre": "Sudáfrica",
           "descripcion": "Vodka Sernova, Baileys, Licor de Café Borghetti, Helado de Dulce de Leche",
-          "precio": 11600,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "tf5",
           "nombre": "Daiquiris",
           "descripcion": "Havana 3 años, Frutilla, Ananá, Durazno o Limón",
-          "precio": 10900,
+          "precio": 12000,
           "disponible": true
         },
         {
           "id": "tf6",
           "nombre": "Smoothie c/ Ron Havana o Vodka Sernova",
           "descripcion": "",
-          "precio": 13500,
+          "precio": 14000,
           "disponible": true
         }
       ]
@@ -1254,63 +1254,63 @@
           "id": "ts1",
           "nombre": "Vodka Sernova c/ Speed",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "ts2",
           "nombre": "Sernova Wild Barries c/ Speed",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "ts3",
           "nombre": "Sernova Sweet Apple Pears c/ Speed",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "ts4",
           "nombre": "Sernova Tropical Pasión c/ Speed",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "ts5",
           "nombre": "Sernova Caribbean Blend c/ Speed",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "new_1787851455862_1",
           "nombre": "Sernova Ice Pop c/ Speed ",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "new_1787851551218_2",
           "nombre": "Sernova Candy Glow c/  Speed",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9000,
           "disponible": true
         },
         {
           "id": "ts6",
           "nombre": "Absolut c/ Speed",
           "descripcion": "",
-          "precio": 12700,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "ts7",
           "nombre": "Jagermeister c/ Speed",
           "descripcion": "",
-          "precio": 13000,
+          "precio": 13500,
           "disponible": true
         }
       ]
@@ -1373,133 +1373,133 @@
           "id": "caf1",
           "nombre": "Expreso Chico",
           "descripcion": "",
-          "precio": 3300,
+          "precio": 3700,
           "disponible": true
         },
         {
           "id": "caf2",
           "nombre": "Expreso Jarro",
           "descripcion": "",
-          "precio": 3400,
+          "precio": 3800,
           "disponible": true
         },
         {
           "id": "caf3",
           "nombre": "Expreso Doble",
           "descripcion": "",
-          "precio": 4800,
+          "precio": 5300,
           "disponible": true
         },
         {
           "id": "caf4",
           "nombre": "Café con Leche",
           "descripcion": "",
-          "precio": 4800,
+          "precio": 5300,
           "disponible": true
         },
         {
           "id": "caf5",
           "nombre": "Café con Crema Jarro",
           "descripcion": "Café con crema de leche batida",
-          "precio": 4800,
+          "precio": 5300,
           "disponible": true
         },
         {
           "id": "caf6",
           "nombre": "Café con Crema Doble",
           "descripcion": "Café con crema de leche batida",
-          "precio": 6800,
+          "precio": 7500,
           "disponible": true
         },
         {
           "id": "caf7",
           "nombre": "Café Suizo",
           "descripcion": "Helado de Crema Americana, Café y Chocolate",
-          "precio": 8100,
+          "precio": 8900,
           "disponible": true
         },
         {
           "id": "caf8",
           "nombre": "Capuccino Jarro",
           "descripcion": "Café, crema de leche batida, canela y chocolate rallado ",
-          "precio": 4900,
+          "precio": 5400,
           "disponible": true
         },
         {
           "id": "caf9",
           "nombre": "Capuccino Doble",
           "descripcion": "Café, crema de leche batida, canela y chocolate rallado",
-          "precio": 8100,
+          "precio": 8900,
           "disponible": true
         },
         {
           "id": "caf10",
           "nombre": "Irlandés Jarro",
           "descripcion": "Café, whiskey, crema de leche batida, canela y chocolate rallado ",
-          "precio": 5300,
+          "precio": 5900,
           "disponible": true
         },
         {
           "id": "caf11",
           "nombre": "Irlandés Doble",
           "descripcion": "Café, whiskey, crema de leche batida, canela y chocolate rallado ",
-          "precio": 8500,
+          "precio": 9400,
           "disponible": true
         },
         {
           "id": "caf12",
           "nombre": "Café Borghetti",
           "descripcion": "Café con Licor de Café Borghetti",
-          "precio": 8500,
+          "precio": 9400,
           "disponible": true
         },
         {
           "id": "caf13",
           "nombre": "Submarino",
           "descripcion": "Leche, chocolate aguila y ralladura de chocolate ",
-          "precio": 6500,
+          "precio": 7200,
           "disponible": true
         },
         {
           "id": "caf14",
           "nombre": "Té Clásico o Mate Cocido",
           "descripcion": "",
-          "precio": 3200,
+          "precio": 3600,
           "disponible": true
         },
         {
           "id": "caf15",
           "nombre": "Té Saborizado",
           "descripcion": "A elección.",
-          "precio": 3200,
+          "precio": 3600,
           "disponible": true
         },
         {
           "id": "caf16",
           "nombre": "Medialuna / Criollo",
           "descripcion": "Medialuna dulce y Criollo de grasa ",
-          "precio": 1600,
+          "precio": 1800,
           "disponible": true
         },
         {
           "id": "caf17",
           "nombre": "Alfajor",
           "descripcion": "Maicena con dulce de leche (Hornet)",
-          "precio": 5600,
+          "precio": 6000,
           "disponible": true
         },
         {
           "id": "caf18",
           "nombre": "Mafalda",
           "descripcion": "Medialuna caliente con jamón y queso",
-          "precio": 3300,
+          "precio": 4500,
           "disponible": true
         },
         {
           "id": "caf19",
           "nombre": "Porción de Torta",
           "descripcion": "A elección.",
-          "precio": 12100,
+          "precio": 13000,
           "disponible": true
         }
       ]
@@ -1513,21 +1513,28 @@
           "id": "des1",
           "nombre": "Desayuno Simple",
           "descripcion": "Café con Leche o Té, Jugo Exprimido, 1 medialuna y 2 criollos",
-          "precio": 10700,
+          "precio": 11800,
           "disponible": true
         },
         {
           "id": "des2",
           "nombre": "Desayuno Completo",
           "descripcion": "Café con Leche o Té, Jugo Exprimido, 2 medialunas y 1 criollo, tostadas de pan de campo, manteca y mermelada",
-          "precio": 14500,
+          "precio": 16000,
+          "disponible": true
+        },
+        {
+          "id": "new_1798212371728_1",
+          "nombre": "Desayuno Tentación",
+          "descripcion": "Café con Leche o Té, Jugo Exprimido y Porción de torta a elección",
+          "precio": 18000,
           "disponible": true
         },
         {
           "id": "des3",
           "nombre": "Desayuno El Bajo",
           "descripcion": "Café con Leche o Té, Jugo Exprimido, Tostadas de pan de campo, huevo revuelto, 2 fetas de queso, 2 fetas de jamón cocido, manteca, mermelada y fruta de estación",
-          "precio": 18000,
+          "precio": 19800,
           "disponible": true
         }
       ]
@@ -1541,49 +1548,49 @@
           "id": "pos1",
           "nombre": "Copa de Tiramisú Borghetti",
           "descripcion": "",
-          "precio": 8500,
+          "precio": 9500,
           "disponible": true
         },
         {
           "id": "pos2",
           "nombre": "Crocante de Pera",
           "descripcion": "Tibio con Helado de Crema Americana y canela",
-          "precio": 12100,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "pos3",
           "nombre": "Brownie con Nuez",
           "descripcion": "Tibio con Helado de Crema Americana",
-          "precio": 12100,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "pos4",
           "nombre": "Strudel de Manzana",
           "descripcion": "Tibio con Helado de Crema Americana",
-          "precio": 12100,
+          "precio": 13000,
           "disponible": true
         },
         {
           "id": "pos5",
           "nombre": "Bocha de Helado",
           "descripcion": "Americana · Chocolate · Dulce de Leche · Frutilla · Limón",
-          "precio": 3200,
+          "precio": 4000,
           "disponible": true
         },
         {
           "id": "pos6",
           "nombre": "Ensalada de Frutas",
           "descripcion": "",
-          "precio": 6700,
+          "precio": 8000,
           "disponible": true
         },
         {
           "id": "pos7",
           "nombre": "Macedonia",
           "descripcion": "Ensalada de fruta con helado de americana.",
-          "precio": 9400,
+          "precio": 11000,
           "disponible": true
         }
       ]
@@ -1597,70 +1604,63 @@
           "id": "sal1",
           "nombre": "Gaseosa 350cc (linea Pepsi)",
           "descripcion": "",
-          "precio": 4600,
+          "precio": 5000,
           "disponible": true
         },
         {
           "id": "sal2",
           "nombre": "Gaseosa 500cc (linea Pepsi)",
           "descripcion": "",
-          "precio": 6000,
+          "precio": 6500,
           "disponible": true
         },
         {
           "id": "sal3",
           "nombre": "Agua Saborizada Levite 500cc ",
           "descripcion": "",
-          "precio": 6000,
+          "precio": 6500,
           "disponible": true
         },
         {
           "id": "sal4",
           "nombre": "Agua con o sin Gas 500cc (Villavicencio)",
           "descripcion": "",
-          "precio": 5500,
+          "precio": 6000,
           "disponible": true
         },
         {
           "id": "sal5",
           "nombre": "Licuados",
           "descripcion": "",
-          "precio": 7000,
+          "precio": 8000,
           "disponible": true
         },
         {
           "id": "sal6",
           "nombre": "Smoothies",
           "descripcion": "",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sal7",
           "nombre": "Milkshake",
           "descripcion": "",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sal8",
           "nombre": "Exprimido de Naranja",
           "descripcion": "",
-          "precio": 7000,
+          "precio": 8000,
           "disponible": true
         },
         {
           "id": "sal9",
           "nombre": "Speed 269cc",
           "descripcion": "",
-          "precio": 4900,
-          "disponible": true
-        },
-        {
-          "id": "sal10",
-          "nombre": "Speed Zero 269cc",
-          "descripcion": "",
-          "precio": 3300,
+          "precio": 6000,
           "disponible": true
         }
       ]
@@ -1674,49 +1674,49 @@
           "id": "sm1",
           "nombre": "1 · Cool Mango",
           "descripcion": "Mango · Durazno · Frutilla — Rico en vitaminas C y E",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sm2",
           "nombre": "2 · Ananá Groove",
           "descripcion": "Ananá · Banana · Durazno — Rico en vitamina C y potasio",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sm3",
           "nombre": "3 · Passion Blend",
           "descripcion": "Maracuyá · Ananá · Durazno — Rico en nutrientes",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sm4",
           "nombre": "4 · Vita Light",
           "descripcion": "Durazno · Ananá · Frutilla — Rico en vitaminas C, E, B1 y B6",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sm5",
           "nombre": "5 · Power Mix",
           "descripcion": "Granada · Frutilla · Banana — Rico en vitamina B6 y potasio",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sm6",
           "nombre": "6 · The Sublime",
           "descripcion": "Kiwi · Ananá · Durazno — Rico en sales minerales",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         },
         {
           "id": "sm7",
           "nombre": "7 · Blue Sunset",
           "descripcion": "Arándano · Frutilla · Banana — Alto contenido de vitamina C y minerales",
-          "precio": 9000,
+          "precio": 10000,
           "disponible": true
         }
       ]
