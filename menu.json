@@ -1000,8 +1000,15 @@
         },
         {
           "id": "tra7",
-          "nombre": "Copa Vermouth Carpano ",
+          "nombre": "Copa Vermut Carpano ",
           "descripcion": "Vermut Carpano Rosso, Soda y Rodaja de Naranja",
+          "precio": 11500,
+          "disponible": true
+        },
+        {
+          "id": "new_1798474945477_1",
+          "nombre": "Copa Vermut Carpano Bianco",
+          "descripcion": "Vermut Carpano Bianco, Soda y Rodaja de Limón",
           "precio": 11500,
           "disponible": true
         },
@@ -1171,13 +1178,6 @@
           "nombre": "Campari Tonic",
           "descripcion": "Campari, Agua Tónica y Rodaja de Limón",
           "precio": 11000,
-          "disponible": true
-        },
-        {
-          "id": "tt8",
-          "nombre": "Bianco Tonic",
-          "descripcion": "Vermut Carpano Bianco, Tónica y Rodaja de Limón",
-          "precio": 9900,
           "disponible": true
         },
         {
