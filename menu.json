@@ -828,7 +828,7 @@
           "nombre": "Heineken S/alcohol 473cc",
           "descripcion": "",
           "precio": 11500,
-          "disponible": true
+          "disponible": false
         },
         {
           "id": "cer9",
